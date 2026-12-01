@@ -279,7 +279,7 @@ export default function PackageDetailModal({ tour, onClose, onBookNow }) {
 
           <div className="flex items-center gap-3 w-full sm:w-auto">
             <a
-              href={`https://wa.me/919816000000?text=Hello%20Karooaa%20Team%2C%20I%20want%20to%20inquire%20about%20the%20${encodeURIComponent(tour.title)}`}
+              href={`https://wa.me/919848070319?text=Hello%20Karooaa%20Team%2C%20I%20want%20to%20inquire%20about%20the%20${encodeURIComponent(tour.title)}`}
               target="_blank"
               rel="noreferrer"
               className="px-4 py-3 rounded-full border border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10 text-xs font-semibold flex items-center justify-center gap-2 transition-colors flex-1 sm:flex-none"

@@ -310,7 +310,7 @@ export default function App() {
       {/* Floating WhatsApp Quick Action Button */}
       <aside aria-label="Quick contact" className="fixed bottom-6 right-6 z-40">
         <a
-          href="https://wa.me/919816000000?text=Hello%20Karooaa%20Team%2C%20I%20would%20like%20to%20inquire%20about%20Karnataka%20and%20Goa%20tour%20packages."
+          href="https://wa.me/919848070319?text=Hello%20Karooaa%20Team%2C%20I%20would%20like%20to%20inquire%20about%20Karnataka%20and%20Goa%20tour%20packages."
           target="_blank"
           rel="noreferrer"
           className="group flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl hover:scale-105 active:scale-95 transition-all"

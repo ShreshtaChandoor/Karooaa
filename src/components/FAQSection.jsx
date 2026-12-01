@@ -65,7 +65,7 @@ export default function FAQSection() {
             <p className="text-xs text-stone-300 mt-1">Speak directly with our senior travel planner based in Himachal HQ.</p>
           </div>
           <a
-            href="https://wa.me/919816000000?text=Hello%20Karooaa%2C%20I%20have%20a%20few%20questions%20regarding%20Karnataka%20and%20Goa%20packages"
+            href="https://wa.me/919848070319?text=Hello%20Karooaa%2C%20I%20have%20a%20few%20questions%20regarding%20Karnataka%20and%20Goa%20packages"
             target="_blank"
             rel="noreferrer"
             className="px-6 py-2.5 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs flex items-center gap-2 shrink-0 transition-all shadow-md"

@@ -76,7 +76,7 @@ export default function Navbar({ onOpenCustomTrip, onSelectCategory }) {
 
               {/* Concierge Desk Call Button */}
               <a 
-                href="https://wa.me/919816000000?text=Hi%20Karooaa%20Team%2C%20I%20am%20interested%20in%20planning%20a%20Karnataka%20or%20Goa%20tour"
+                href="https://wa.me/919848070319?text=Hi%20Karooaa%20Team%2C%20I%20am%20interested%20in%20planning%20a%20Karnataka%20or%20Goa%20tour"
                 target="_blank"
                 rel="noreferrer"
                 className="hidden md:flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-full border border-amber-400/30 text-amber-300 bg-amber-400/10 hover:bg-amber-400/20 transition-all"

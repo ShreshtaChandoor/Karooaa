@@ -409,7 +409,7 @@ export default function CustomTripBuilder({ onOpenContact }) {
                   </p>
                   <div className="pt-2">
                     <a
-                      href={`https://wa.me/919816000000?text=Hello%20Karooaa%2C%20I%20just%20submitted%20a%20custom%20trip%20blueprint%20for%20${encodeURIComponent(selectedDestinations.join(' and '))}`}
+                      href={`https://wa.me/919848070319?text=Hello%20Karooaa%2C%20I%20just%20submitted%20a%20custom%20trip%20blueprint%20for%20${encodeURIComponent(selectedDestinations.join(' and '))}`}
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs transition-colors"

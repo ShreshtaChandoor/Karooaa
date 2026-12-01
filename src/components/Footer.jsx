@@ -157,7 +157,7 @@ export default function Footer({ onSelectCategory }) {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                <a href="tel:+919816000000" className="hover:text-white transition-colors">+91 98160 00000 (24/7 Desk)</a>
+                <a href="tel:+919848070319" className="hover:text-white transition-colors">+91 9848070319 (24/7 Desk)</a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-amber-400 shrink-0" />

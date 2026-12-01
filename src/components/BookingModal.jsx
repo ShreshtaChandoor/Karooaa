@@ -415,7 +415,7 @@ export default function BookingModal({ tour, onClose }) {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <a
-                href={`https://wa.me/919816000000?text=Hi%20Karooaa%20Concierge%2C%20I%20have%20sent%20an%20inquiry%20reference%20${inquiryId}%20for%20${encodeURIComponent(tour.title)}.`}
+                href={`https://wa.me/919848070319?text=Hi%20Karooaa%20Concierge%2C%20I%20have%20sent%20an%20inquiry%20reference%20${inquiryId}%20for%20${encodeURIComponent(tour.title)}.`}
                 target="_blank"
                 rel="noreferrer"
                 className="w-full sm:w-auto px-6 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors"
